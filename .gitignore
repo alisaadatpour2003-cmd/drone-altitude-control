@@ -1,0 +1,9 @@
+slprj/
+*_rtw/
+*_sldrt_win64/
+*.slxc
+*.autosave
+*.asv
+*.mex*
+*.rxw64
+.DS_Store
